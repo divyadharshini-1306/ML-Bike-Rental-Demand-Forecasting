@@ -236,30 +236,7 @@ It trains the final XGBoost configuration, prints the chronological validation s
 - The model only saw 2011-2012. For later dates it treats `year` like the most recent training year, so it cannot capture long-term growth.
 - Future work: lag and rolling-demand features, weather interaction features, and an ensemble of XGBoost and LightGBM.
 
-## 10. Troubleshooting
-
-| Problem | Fix |
-|---|---|
-| `ModuleNotFoundError: preprocessing` or `modeling` | Run from the project root, and use `python -m ...` for the scripts |
-| `streamlit: command not found` | Activate the virtual environment and run `pip install -r requirements.txt` |
-| Model fails to load or shows an XGBoost/scikit-learn version error | Reinstall the pinned versions from `requirements.txt`, or run `python -m scripts.train_final_model` to rebuild the model |
-| `FileNotFoundError ... train.csv` | Put `train.csv` and `test.csv` in `data/raw/` |
-| Port 8501 already in use | `streamlit run app/streamlit_app.py --server.port 8502` |
-
-## 12. Team contributions
-
-| Area | Divyadharshini | Naija |
-|---|---|---|
-| Data loading, preprocessing, feature engineering | | ✔ |
-| Exploratory data analysis and EDA report | | ✔ |
-| Model comparison, tuning and evaluation | ✔ | |
-| Training notebook, model saving, figures | ✔ | |
-| Prediction module (`modeling/`) | ✔ | |
-| Final model training script and model compatibility fix | | ✔ |
-| Streamlit app | | ✔ |
-| README, write-up and slides | shared | shared |
-
-## 13. Deliverables and references
+## 10. Deliverables and references
 
 - **Write-up (PDF):** `report/writeup.pdf`
 - **Presentation slides:** `report/slides.pptx`
